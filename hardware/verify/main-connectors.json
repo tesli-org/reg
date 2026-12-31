@@ -1,0 +1,30 @@
+{
+  "J2": {
+    "1": "+VSW",
+    "2": "GND",
+    "3": "+5V",
+    "4": "GND",
+    "5": "+3V3",
+    "6": "GND",
+    "7": "/Module Slots A and B (BHR-12-VUA)/RNG_A",
+    "8": "GND",
+    "9": "/Module Slots A and B (BHR-12-VUA)/CH_EN_A",
+    "10": "/I2C0_SDA",
+    "11": "/I2C0_SCL",
+    "12": "GND"
+  },
+  "J3": {
+    "1": "+VSW",
+    "2": "GND",
+    "3": "+5V",
+    "4": "GND",
+    "5": "+3V3",
+    "6": "GND",
+    "7": "/Module Slots A and B (BHR-12-VUA)/RNG_B",
+    "8": "GND",
+    "9": "/Module Slots A and B (BHR-12-VUA)/CH_EN_B",
+    "10": "/I2C1_SDA",
+    "11": "/I2C1_SCL",
+    "12": "GND"
+  }
+}
