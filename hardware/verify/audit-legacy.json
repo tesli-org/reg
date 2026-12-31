@@ -1,0 +1,229 @@
+{
+  "r1": {
+    "root": "/workspace/bohm/kicad/reg-v1-r1-backup",
+    "wire_through_pin": [
+      {
+        "file": "channel_a.kicad_sch",
+        "ref": "U8",
+        "pin": "7",
+        "pin_name": "SET",
+        "component": "LT3042EMSE",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R49",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "49.9R 0.1%",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R49",
+        "pin": "2",
+        "pin_name": "~",
+        "component": "49.9R 0.1%",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "#PWR0614",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "GND",
+        "net": ""
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R54",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "10k 0.1%",
+        "net": "Net-(D5-K)"
+      },
+      {
+        "file": "power.kicad_sch",
+        "ref": "U1",
+        "pin": "6",
+        "pin_name": "~{PG}",
+        "component": "BQ25170JDSG",
+        "net": "/CHG_PG"
+      },
+      {
+        "file": "mcu.kicad_sch",
+        "ref": "R19",
+        "pin": "2",
+        "pin_name": "~",
+        "component": "10k",
+        "net": "/RP2040 MCU, Flash & Debug/QSPI_SS"
+      }
+    ],
+    "shorted_two_terminal": [
+      {
+        "ref": "C29",
+        "component": "4.7uF 25V",
+        "net": "GND",
+        "sheet": "/Channel A \u2014 Avalanche Noise/"
+      },
+      {
+        "ref": "R26",
+        "component": "120k 0.1%",
+        "net": "GND",
+        "sheet": "/Channel A \u2014 Avalanche Noise/"
+      },
+      {
+        "ref": "R49",
+        "component": "49.9R 0.1%",
+        "net": "GND",
+        "sheet": "/Channel B \u2014 Photodiode Shot Noise/"
+      }
+    ]
+  },
+  "r1a": {
+    "root": "/workspace/bohm/kicad/reg-v1-r1a-dual-backup",
+    "wire_through_pin": [
+      {
+        "file": "channel_a.kicad_sch",
+        "ref": "U8",
+        "pin": "7",
+        "pin_name": "SET",
+        "component": "LT3042EMSE",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R49",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "49.9R 0.1%",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R49",
+        "pin": "2",
+        "pin_name": "~",
+        "component": "49.9R 0.1%",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "#PWR0614",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "GND",
+        "net": ""
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R54",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "10k 0.1%",
+        "net": "Net-(D5-K)"
+      },
+      {
+        "file": "mcu.kicad_sch",
+        "ref": "R19",
+        "pin": "2",
+        "pin_name": "~",
+        "component": "10k",
+        "net": "/RP2040 MCU, Flash & Debug/QSPI_SS"
+      }
+    ],
+    "shorted_two_terminal": [
+      {
+        "ref": "C29",
+        "component": "4.7uF 25V",
+        "net": "GND",
+        "sheet": "/Channel A \u2014 Avalanche Noise/"
+      },
+      {
+        "ref": "R26",
+        "component": "120k 0.1%",
+        "net": "GND",
+        "sheet": "/Channel A \u2014 Avalanche Noise/"
+      },
+      {
+        "ref": "R49",
+        "component": "49.9R 0.1%",
+        "net": "GND",
+        "sheet": "/Channel B \u2014 Photodiode Shot Noise/"
+      }
+    ]
+  },
+  "r1b": {
+    "root": "/workspace/bohm/kicad/reg-v1",
+    "wire_through_pin": [
+      {
+        "file": "channel_a.kicad_sch",
+        "ref": "U8",
+        "pin": "7",
+        "pin_name": "SET",
+        "component": "LT3042EMSE",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R49",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "49.9R 0.1%",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R49",
+        "pin": "2",
+        "pin_name": "~",
+        "component": "49.9R 0.1%",
+        "net": "GND"
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "#PWR0614",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "GND",
+        "net": ""
+      },
+      {
+        "file": "channel_b.kicad_sch",
+        "ref": "R54",
+        "pin": "1",
+        "pin_name": "~",
+        "component": "10k 0.1%",
+        "net": "Net-(D5-K)"
+      },
+      {
+        "file": "mcu.kicad_sch",
+        "ref": "R19",
+        "pin": "2",
+        "pin_name": "~",
+        "component": "10k",
+        "net": "/RP2040 MCU, Flash & Debug/QSPI_SS"
+      }
+    ],
+    "shorted_two_terminal": [
+      {
+        "ref": "C29",
+        "component": "4.7uF 25V",
+        "net": "GND",
+        "sheet": "/Channel A \u2014 Avalanche Noise/"
+      },
+      {
+        "ref": "R26",
+        "component": "120k 0.1%",
+        "net": "GND",
+        "sheet": "/Channel A \u2014 Avalanche Noise/"
+      },
+      {
+        "ref": "R49",
+        "component": "49.9R 0.1%",
+        "net": "GND",
+        "sheet": "/Channel B \u2014 Photodiode Shot Noise/"
+      }
+    ]
+  }
+}

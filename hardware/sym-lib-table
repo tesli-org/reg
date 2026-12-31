@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "reg-v1")(type "KiCad")(uri "${KIPRJMOD}/reg-v1.kicad_sym")(options "")(descr "Project local symbols for REG v1"))
+)
