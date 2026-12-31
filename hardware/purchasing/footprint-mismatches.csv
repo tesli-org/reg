@@ -1,0 +1,61 @@
+Project,RefDes,Schematic_Footprint,Purchase_MPN,Purchase_Package,Issue,Previously_Suggested_Footprint
+main,C7,Capacitor_SMD:C_1210_3225Metric,EEE-FK1V470P,SMD electrolytic can 6.3 mm dia x 6.1 mm,Polarized electrolytic; change nonpolarized symbol and 1210 footprint.,Capacitor_SMD:CP_Elec_6.3x5.8 (verify against Panasonic drawing)
+main,C8,Capacitor_SMD:C_1210_3225Metric,EEE-FK1V470P,SMD electrolytic can 6.3 mm dia x 6.1 mm,Polarized electrolytic; change nonpolarized symbol and 1210 footprint.,Capacitor_SMD:CP_Elec_6.3x5.8 (verify against Panasonic drawing)
+main,C11,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C12,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C13,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C15,Capacitor_SMD:C_0603_1608Metric,CL05A105KA5NQNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C16,Capacitor_SMD:C_0603_1608Metric,CL05A105KA5NQNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C17,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C18,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C19,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C20,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C22,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C23,Capacitor_SMD:C_0603_1608Metric,CL05C150JB5NNNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C24,Capacitor_SMD:C_0603_1608Metric,CL05C150JB5NNNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C70,Capacitor_SMD:C_0603_1608Metric,CL05B104KB54PNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C72,Capacitor_SMD:C_0603_1608Metric,CL05A225KP5NSNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C78,Capacitor_SMD:C_0603_1608Metric,CL05A105KA5NQNC,0402,Schematic footprint does not match purchased 0402 package.,Capacitor_SMD:C_0402_1005Metric
+main,C81,Capacitor_SMD:C_0603_1608Metric,C1206C333J1GEC7210,1206,Schematic footprint does not match purchased 1206 package.,Capacitor_SMD:C_1206_3216Metric
+main,FB1,Inductor_SMD:L_0603_1608Metric,BLM15PX601SN1D,0402,Schematic footprint does not match purchased 0402 package.,Inductor_SMD:L_0402_1005Metric
+main,J6,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,USB4105-GF-A,USB-C 16-pin SMD/through-hole,USB-C substitute requires the GCT manufacturer footprint.,GCT USB4105-GF-A manufacturer footprint
+main,J7,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD,FTS-105-01-L-DV-A-P-TR,SMD 2x5 1.27 mm unshrouded,Different Samtec series; check recommended land pattern.,Samtec FTS-105-01-L-DV-A-P-TR recommended land pattern — Check required: substitute is from a different Samtec series.
+main,L1,Inductor_SMD:L_Coilcraft_XFL4020,SRN4018-220M,SMD 4.0 x 4.0 mm,Different inductor manufacturer; check Bourns land pattern.,"Bourns SRN4018 recommended land pattern — Check required: same 4 x 4 mm body size, different manufacturer."
+main,R11,Resistor_SMD:R_0603_1608Metric,RC0402FR-070RL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R12,Resistor_SMD:R_0603_1608Metric,RC0402FR-075K1L,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R13,Resistor_SMD:R_0603_1608Metric,RC0402FR-075K1L,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R14,Resistor_SMD:R_0603_1608Metric,RC0402FR-0724RL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R15,Resistor_SMD:R_0603_1608Metric,RC0402FR-0724RL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R16,Resistor_SMD:R_0603_1608Metric,RC0402FR-0724RL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R17,Resistor_SMD:R_0603_1608Metric,RC0402FR-0724RL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R18,Resistor_SMD:R_0603_1608Metric,RC0402FR-0710KL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R19,Resistor_SMD:R_0603_1608Metric,RC0402FR-0710KL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R20,Resistor_SMD:R_0603_1608Metric,RC0402FR-071KL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R21,Resistor_SMD:R_0603_1608Metric,RC0402FR-071KL,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R22,Resistor_SMD:R_0603_1608Metric,RC0402FR-074K7L,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R23,Resistor_SMD:R_0603_1608Metric,RC0402FR-074K7L,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R70,Resistor_SMD:R_0603_1608Metric,RE0402BRE071ML,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R71,Resistor_SMD:R_0603_1608Metric,RN73R1ETTP1433B25,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R82,Resistor_SMD:R_0603_1608Metric,RC0402FR-071ML,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,R83,Resistor_SMD:R_0603_1608Metric,RC0402FR-0782K5L,0402,Schematic footprint does not match purchased 0402 package.,Resistor_SMD:R_0402_1005Metric
+main,TP1,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+main,TP2,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+main,TP13,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP1,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP2,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP3,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP4,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP5,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP6,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP13,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP14,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-cha,TP15,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP1,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP2,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP3,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP4,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP5,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP6,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP7,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP8,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
+mod-chb,TP9,TestPoint:TestPoint_Pad_D1.5mm,5015,SMD miniature test point,Keystone 5015 requires its own land pattern if fitted; alternatively use bare PCB pads.,TestPoint:TestPoint_Keystone_5015
