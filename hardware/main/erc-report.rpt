@@ -1,0 +1,269 @@
+ERC report (2026-12-30T11:26:40-0800, Encoding UTF8)
+
+***** Sheet /
+[footprint_link_issues]: The current configuration does not include the footprint library 'TerminalBlock'.
+    ; warning
+    @(27.94 mm, 39.37 mm): Symbol J1 [Conn_01x02]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Fuse'.
+    ; warning
+    @(48.26 mm, 36.83 mm): Symbol F1 [Fuse]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Diode_SMD'.
+    ; warning
+    @(64.77 mm, 48.26 mm): Symbol D6 [D_TVS]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(80.01 mm, 48.26 mm): Symbol C1 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(62.23 mm, 77.47 mm): Symbol R70 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Diode_SMD'.
+    ; warning
+    @(80.01 mm, 77.47 mm): Symbol D7 [D_Schottky]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(62.23 mm, 95.25 mm): Symbol R71 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(71.12 mm, 95.25 mm): Symbol C70 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(175.26 mm, 87.63 mm): Symbol C7 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(190.50 mm, 87.63 mm): Symbol C8 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TestPoint'.
+    ; warning
+    @(205.74 mm, 68.58 mm): Symbol TP1 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_IDC'.
+    ; warning
+    @(80.01 mm, 69.85 mm): Symbol J2 [Conn_02x06_Odd_Even]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(39.37 mm, 199.39 mm): Symbol R90 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(64.77 mm, 199.39 mm): Symbol R91 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_IDC'.
+    ; warning
+    @(199.39 mm, 69.85 mm): Symbol J3 [Conn_02x06_Odd_Even]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(160.02 mm, 199.39 mm): Symbol R94 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(185.42 mm, 199.39 mm): Symbol R95 [R]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(25.40 mm, 48.26 mm): Horizontal Wire, length 44.45 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_Wire'.
+    ; warning
+    @(82.55 mm, 48.26 mm): Symbol SW3 [SW_SPST]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(104.14 mm, 48.26 mm): Symbol R85 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(120.65 mm, 109.22 mm): Symbol R82 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(156.21 mm, 60.96 mm): Symbol C74 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(120.65 mm, 127.00 mm): Symbol R83 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(167.64 mm, 60.96 mm): Symbol C75 [C]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(167.64 mm, 48.26 mm): Horizontal Wire, length 7.62 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(187.96 mm, 82.55 mm): Symbol C81 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    ; warning
+    @(35.56 mm, 205.74 mm): Symbol MH1 [MountingHole_Pad]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    ; warning
+    @(55.88 mm, 205.74 mm): Symbol MH2 [MountingHole_Pad]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    ; warning
+    @(76.20 mm, 205.74 mm): Symbol MH3 [MountingHole_Pad]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_DFN_QFN'.
+    ; warning
+    @(210.82 mm, 68.58 mm): Symbol U23 [MAX17501FxTB]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'.
+    ; warning
+    @(96.52 mm, 205.74 mm): Symbol MH4 [MountingHole_Pad]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(55.88 mm, 240.03 mm): Symbol R10 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(232.41 mm, 82.55 mm): Symbol C72 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Inductor_SMD'.
+    ; warning
+    @(240.03 mm, 63.50 mm): Symbol L1 [L]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(76.20 mm, 240.03 mm): Symbol C9 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(96.52 mm, 240.03 mm): Symbol R11 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(256.54 mm, 76.20 mm): Symbol C73 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TestPoint'.
+    ; warning
+    @(262.89 mm, 55.88 mm): Symbol TP2 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(269.24 mm, 76.20 mm): Symbol C76 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(316.23 mm, 73.66 mm): Symbol C78 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
+    ; warning
+    @(340.36 mm, 63.50 mm): Symbol U24 [LP5907MFX-3.3]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TestPoint'.
+    ; warning
+    @(354.33 mm, 53.34 mm): Symbol TP13 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(360.68 mm, 71.12 mm): Symbol C77 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(74.93 mm, 132.08 mm): Symbol R19 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(74.93 mm, 148.59 mm): Symbol R20 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Button_Switch_SMD'.
+    ; warning
+    @(54.61 mm, 157.48 mm): Symbol SW2 [SW_Push]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_SO'.
+    ; warning
+    @(111.76 mm, 138.43 mm): Symbol U5 [W25Q16JVSS]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Button_Switch_SMD'.
+    ; warning
+    @(152.40 mm, 106.68 mm): Symbol SW1 [SW_Push]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(167.64 mm, 95.25 mm): Symbol R18 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(135.89 mm, 138.43 mm): Symbol C22 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(194.31 mm, 90.17 mm): Symbol C15 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(72.39 mm, 208.28 mm): Symbol C23 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Crystal'.
+    ; warning
+    @(95.25 mm, 199.39 mm): Symbol Y1 [Crystal_GND24]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(118.11 mm, 208.28 mm): Symbol C24 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(135.89 mm, 199.39 mm): Symbol R21 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(229.87 mm, 92.71 mm): Symbol C16 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Inductor_SMD'.
+    ; warning
+    @(237.49 mm, 85.09 mm): Symbol FB1 [FerriteBead]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_DFN_QFN'.
+    ; warning
+    @(214.63 mm, 144.78 mm): Symbol U4 [RP2040]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_1.27mm'.
+    ; warning
+    @(85.09 mm, 255.27 mm): Symbol J7 [Conn_ARM_JTAG_SWD_10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(251.46 mm, 101.60 mm): Symbol R22 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(260.35 mm, 101.60 mm): Symbol R23 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(275.59 mm, 49.53 mm): Symbol C17 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(289.56 mm, 49.53 mm): Symbol C18 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(304.80 mm, 49.53 mm): Symbol C19 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(320.04 mm, 49.53 mm): Symbol C20 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(335.28 mm, 49.53 mm): Symbol C21 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_USB'.
+    ; warning
+    @(54.61 mm, 124.46 mm): Symbol J6 [USB_C_Receptacle_USB2.0_16P]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(91.44 mm, 121.92 mm): Symbol R12 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(118.11 mm, 96.52 mm): Symbol C10 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(132.08 mm, 96.52 mm): Symbol C11 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(104.14 mm, 129.54 mm): Symbol R13 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(167.64 mm, 115.57 mm): Symbol R14 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(167.64 mm, 118.11 mm): Symbol R15 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(149.86 mm, 144.78 mm): Symbol C12 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_SO'.
+    ; warning
+    @(195.58 mm, 118.11 mm): Symbol U3 [ADUM3160]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(260.35 mm, 100.33 mm): Symbol C13 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(260.35 mm, 115.57 mm): Symbol R16 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(260.35 mm, 118.11 mm): Symbol R17 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(275.59 mm, 100.33 mm): Symbol C14 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(275.59 mm, 95.25 mm): Symbol R60 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
+    ; warning
+    @(275.59 mm, 129.54 mm): Symbol R67 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_LGA'.
+    ; warning
+    @(304.80 mm, 115.57 mm): Symbol U20 [LIS3MDL]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(340.36 mm, 128.27 mm): Symbol C62 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
+    ; warning
+    @(358.14 mm, 105.41 mm): Symbol C63 [C]
+
+***** Sheet /Single Makita LXT 18V Input/
+
+***** Sheet /Main Switch, 5V Buck, 3V3, Chassis/
+
+***** Sheet /Galvanic USB Isolation (ADuM3160)/
+
+***** Sheet /RP2040 MCU, Flash & Debug/
+
+***** Sheet /Module Slots A and B (BHR-12-VUA)/
+
+***** Sheet /Sensors (optional LIS3MDL on I2C0)/
+
+ ** ERC messages: 84  Errors 0  Warnings 84
