@@ -1,0 +1,607 @@
+{
+  "C1": {
+    "from": "CL31B225KBHNNNE",
+    "to": "12061C225KAT2A",
+    "suggested": ""
+  },
+  "C11": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C12": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C13": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C15": {
+    "from": "CL10A105KB8NNNC",
+    "to": "CL05A105KA5NQNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C16": {
+    "from": "CL10A105KB8NNNC",
+    "to": "CL05A105KA5NQNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C17": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C18": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C19": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C20": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C22": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C23": {
+    "from": "CL10C150JB8NNNC",
+    "to": "CL05C150JB5NNNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C24": {
+    "from": "CL10C150JB8NNNC",
+    "to": "CL05C150JB5NNNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C25": {
+    "from": "CL10A105KB8NNNC",
+    "to": "CL05A105KA5NQNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C27": {
+    "from": "CL31B225KBHNNNE",
+    "to": "12061C225KAT2A",
+    "suggested": ""
+  },
+  "C31": {
+    "from": "CL21A106KAFNNNE",
+    "to": "CL21A106KAYNNNE",
+    "suggested": ""
+  },
+  "C32": {
+    "from": "CL21A106KAFNNNE",
+    "to": "CL21A106KAYNNNE",
+    "suggested": ""
+  },
+  "C33": {
+    "from": "CL21A106KAFNNNE",
+    "to": "CL21A106KAYNNNE",
+    "suggested": ""
+  },
+  "C34": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C36": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C37": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C38": {
+    "from": "CL10C2R2CB8NNNC",
+    "to": "GRM1555C1H2R2CA01D",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C39": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C40": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C41": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C42": {
+    "from": "CL10C2R7CB8NNNC",
+    "to": "GRM1555C1H2R7CA01D",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C43": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C44": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C45": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C46": {
+    "from": "CL10A105KB8NNNC",
+    "to": "CL05A105KA5NQNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C48": {
+    "from": "CL10A105KB8NNNC",
+    "to": "CL05A105KA5NQNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C51": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C54": {
+    "from": "CL10C2R2CB8NNNC",
+    "to": "GRM1555C1H2R2CA01D",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C55": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C56": {
+    "from": "CL10C2R2CB8NNNC",
+    "to": "GRM1555C1H2R2CA01D",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C57": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C58": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C59": {
+    "from": "CL10C2R2CB8NNNC",
+    "to": "GRM1555C1H2R2CA01D",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C60": {
+    "from": "CL10B105KP8NNNC",
+    "to": "B32529C0105J000",
+    "suggested": "Capacitor_THT:C_Rect_L7.3mm_W4.5mm_P5.00mm (verify against TDK drawing)"
+  },
+  "C64": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C70": {
+    "from": "CL10B104KB8NNNC",
+    "to": "CL05B104KB54PNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C72": {
+    "from": "CL10A225KP8NNNC",
+    "to": "CL05A225KP5NSNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C73": {
+    "from": "CL21A226MAQNNNE",
+    "to": "C2012X5R1A226M125AE",
+    "suggested": ""
+  },
+  "C74": {
+    "from": "CL31B475KBHNNNE",
+    "to": "GRM31CR71H475KA12L",
+    "suggested": ""
+  },
+  "C75": {
+    "from": "CL31B475KBHNNNE",
+    "to": "GRM31CR71H475KA12L",
+    "suggested": ""
+  },
+  "C76": {
+    "from": "CL21A226MAQNNNE",
+    "to": "C2012X5R1A226M125AE",
+    "suggested": ""
+  },
+  "C78": {
+    "from": "CL10A105KB8NNNC",
+    "to": "CL05A105KA5NQNC",
+    "suggested": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "C81": {
+    "from": "CL10B333KB8NNNC",
+    "to": "C1206C333J1GEC7210",
+    "suggested": "Capacitor_SMD:C_1206_3216Metric"
+  },
+  "D7": {
+    "from": "BAT54W-7-F",
+    "to": "BAT54T1G",
+    "suggested": ""
+  },
+  "FB1": {
+    "from": "BLM18PG601SN1D",
+    "to": "BLM15PX601SN1D",
+    "suggested": "Inductor_SMD:L_0402_1005Metric"
+  },
+  "FB2": {
+    "from": "BLM18PG601SN1D",
+    "to": "BLM15PX601SN1D",
+    "suggested": "Inductor_SMD:L_0402_1005Metric"
+  },
+  "FB3": {
+    "from": "BLM18PG601SN1D",
+    "to": "BLM15PX601SN1D",
+    "suggested": "Inductor_SMD:L_0402_1005Metric"
+  },
+  "FB4": {
+    "from": "BLM18PG601SN1D",
+    "to": "BLM15PX601SN1D",
+    "suggested": "Inductor_SMD:L_0402_1005Metric"
+  },
+  "FB5": {
+    "from": "BLM18PG601SN1D",
+    "to": "BLM15PX601SN1D",
+    "suggested": "Inductor_SMD:L_0402_1005Metric"
+  },
+  "J6": {
+    "from": "TYPE-C-31-M-12",
+    "to": "USB4105-GF-A",
+    "suggested": "GCT USB4105-GF-A manufacturer footprint"
+  },
+  "J7": {
+    "from": "FTR-105-03-G-D",
+    "to": "FTS-105-01-L-DV-A-P-TR",
+    "suggested": "Samtec FTS-105-01-L-DV-A-P-TR recommended land pattern \u2014 Check required: substitute is from a different Samtec series."
+  },
+  "L1": {
+    "from": "XFL4020-223MEC",
+    "to": "SRN4018-220M",
+    "suggested": "Bourns SRN4018 recommended land pattern \u2014 Check required: same 4 x 4 mm body size, different manufacturer."
+  },
+  "Q1": {
+    "from": "BSS138",
+    "to": "BSS138LT1G",
+    "suggested": ""
+  },
+  "R11": {
+    "from": "RC0603JR-070RL",
+    "to": "RC0402FR-070RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R12": {
+    "from": "RC0603FR-075K1L",
+    "to": "RC0402FR-075K1L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R13": {
+    "from": "RC0603FR-075K1L",
+    "to": "RC0402FR-075K1L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R14": {
+    "from": "RC0603FR-0724RL",
+    "to": "RC0402FR-0724RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R15": {
+    "from": "RC0603FR-0724RL",
+    "to": "RC0402FR-0724RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R16": {
+    "from": "RC0603FR-0724RL",
+    "to": "RC0402FR-0724RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R17": {
+    "from": "RC0603FR-0724RL",
+    "to": "RC0402FR-0724RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R18": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R19": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R20": {
+    "from": "RC0603FR-071KL",
+    "to": "RC0402FR-071KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R21": {
+    "from": "RC0603FR-071KL",
+    "to": "RC0402FR-071KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R22": {
+    "from": "RC0603FR-074K7L",
+    "to": "RC0402FR-074K7L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R23": {
+    "from": "RC0603FR-074K7L",
+    "to": "RC0402FR-074K7L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R24": {
+    "from": "RC0603FR-07105KL",
+    "to": "RC0402FR-13105KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R25": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R26": {
+    "from": "ERA-3AEB124V",
+    "to": "RT0402BRD07120KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R27": {
+    "from": "RC0603FR-071KL",
+    "to": "RC0402FR-071KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R28": {
+    "from": "RC0603FR-071KL",
+    "to": "RC0402FR-071KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R29": {
+    "from": "RC0603FR-071KL",
+    "to": "RC0402FR-071KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R30": {
+    "from": "ERA-3AEB104V",
+    "to": "RT0402BRD07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R31": {
+    "from": "ERA-3AEB203V",
+    "to": "RT0402BRD0720KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R32": {
+    "from": "ERA-3AEB103V",
+    "to": "RT0402BRD0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R33": {
+    "from": "ERA-3AEB103V",
+    "to": "RT0402BRD0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R34": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R35": {
+    "from": "RC0603FR-07100KL",
+    "to": "RC0402FR-07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R36": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R37": {
+    "from": "RC0603FR-07680RL",
+    "to": "RC0402FR-07680RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R38": {
+    "from": "RC0603FR-07100KL",
+    "to": "RC0402FR-07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R39": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R40": {
+    "from": "RC0603FR-07680RL",
+    "to": "RC0402FR-07680RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R41": {
+    "from": "ERA-3AEB473V",
+    "to": "RT0402BRD0747KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R42": {
+    "from": "ERA-3AEB473V",
+    "to": "RT0402BRD0747KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R43": {
+    "from": "RC0603FR-07100KL",
+    "to": "RC0402FR-07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R44": {
+    "from": "RC0603FR-0733RL",
+    "to": "RC0402FR-0733RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R46": {
+    "from": "ERA-3AEB363V",
+    "to": "RT0402BRD0736KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R47": {
+    "from": "ERA-3AEB222V",
+    "to": "RT0402BRD072K2L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R48": {
+    "from": "RC0603FR-07100RL",
+    "to": "RC0402FR-07100RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R49": {
+    "from": "ERA-3AEB49R9V",
+    "to": "RT0402BRD0749R9L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R50": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R51": {
+    "from": "ERA-3AEB103V",
+    "to": "RT0402BRD0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R52": {
+    "from": "ERA-3AEB103V",
+    "to": "RT0402BRD0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R53": {
+    "from": "ERA-3AEB3652V",
+    "to": "RT0402BRD0736K5L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R54": {
+    "from": "ERA-3AEB103V",
+    "to": "RT0402BRD0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R55": {
+    "from": "ERA-3AEB3011V",
+    "to": "RT0402BRD073K01L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R56": {
+    "from": "RC0603FR-07100KL",
+    "to": "RC0402FR-07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R57": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R58": {
+    "from": "RC0603FR-07309RL",
+    "to": "RC0402FR-07309RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R59": {
+    "from": "RC0603FR-07100KL",
+    "to": "RC0402FR-07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R61": {
+    "from": "RC0603FR-0710KL",
+    "to": "RC0402FR-0710KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R62": {
+    "from": "RC0603FR-07309RL",
+    "to": "RC0402FR-07309RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R63": {
+    "from": "ERA-3AEB473V",
+    "to": "RT0402BRD0747KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R64": {
+    "from": "ERA-3AEB473V",
+    "to": "RT0402BRD0747KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R65": {
+    "from": "RC0603FR-07100KL",
+    "to": "RC0402FR-07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R66": {
+    "from": "RC0603FR-0733RL",
+    "to": "RC0402FR-0733RL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R70": {
+    "from": "ERA-3AEB105V",
+    "to": "RE0402BRE071ML",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R71": {
+    "from": "ERA-3AEB1433V",
+    "to": "RN73R1ETTP1433B25",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R82": {
+    "from": "RC0603FR-071ML",
+    "to": "RC0402FR-071ML",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R83": {
+    "from": "RC0603FR-0782K5L",
+    "to": "RC0402FR-0782K5L",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "R84": {
+    "from": "RC0603FR-07100KL",
+    "to": "RC0402FR-07100KL",
+    "suggested": "Resistor_SMD:R_0402_1005Metric"
+  },
+  "SW1": {
+    "from": "TL3342F160QG",
+    "to": "TL3342F160QG/TR",
+    "suggested": ""
+  },
+  "SW2": {
+    "from": "TL3342F160QG",
+    "to": "TL3342F160QG/TR",
+    "suggested": ""
+  },
+  "U7": {
+    "from": "TPS7A4101DGNR",
+    "to": "TPS7A4101DGNT",
+    "suggested": ""
+  },
+  "U23": {
+    "from": "MAX17501FATP+",
+    "to": "MAX17501FATB+T",
+    "suggested": ""
+  }
+}

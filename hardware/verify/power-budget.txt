@@ -1,0 +1,21 @@
++5V total current: 106.0540 mA
+('main', 'RP2040', 35.0, '+3V3')
+('main', 'ADuM3160 unit side', 10.0, '+3V3')
+('main', 'Main I2C pull-ups and optional LIS3MDL allowance', 0.2, '+3V3')
+('mod-cha', 'Channel A analog', 20.5, '+5V -> +2V8')
+('mod-chb', 'Channel B LED and analog', 39.8, '+5V -> +2V8')
+('mod-cha', 'ADS1115 + TMP118', 0.205, '+3V3')
+('mod-chb', 'ADS1115 + TMP118', 0.205, '+3V3')
+('mod-cha', 'CH_EN pulldown (3.3 V)', 0.033, '+3V3')
+('mod-chb', 'CH_EN pulldown (3.3 V)', 0.033, '+3V3')
+('mod-cha', 'RNG_OUT pulldown on main, driven by module', 0.013999999999999999, '+2V8')
+('mod-chb', 'RNG_OUT pulldown on main, driven by module', 0.013999999999999999, '+2V8')
+('mod-cha', 'R84 bias-enable pulldown', 0.05, '+5V')
+('mod-cha', '12 V bias plus regulator quiescent (r1b)', 3.1, 'VPACK')
+('mod-cha', 'Added Zener-node divider R86/R87 at 10 V', 0.001694915254237288, 'VPACK')
+('main', 'UVLO divider', 0.016628175519630486, 'VPACK')
+('main', 'Pack ADC divider', 0.015748031496062992, 'VPACK')
+Efficiency 85%: main=266.47 mW, mod-cha=178.20 mW, mod-chb=235.60 mW, F1 + R85=2.11 mW
+  Total 0.6824 W, 37.91 mA at 18 V, 45.49 mA at 15 V; 142.4 h = 5.94 days; 30 days requires 5.05 full packs
+Efficiency 65%: main=348.28 mW, mod-cha=215.85 mW, mod-chb=308.09 mW, F1 + R85=3.48 mW
+  Total 0.8757 W, 48.65 mA at 18 V, 58.38 mA at 15 V; 111.0 h = 4.62 days; 30 days requires 6.49 full packs

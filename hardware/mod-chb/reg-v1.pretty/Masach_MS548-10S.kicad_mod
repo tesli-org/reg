@@ -1,0 +1,102 @@
+(footprint "Masach_MS548-10S"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Masach MS548-10S one-piece RF shield, external 54.8 x 40.8 x 11.0 mm. Approximate perimeter land pattern; confirm against manufacturer drawing before layout.")
+	(tags "RF shield")
+	(property "Reference" "REF**"
+		(at 0 -22 0)
+		(layer "F.SilkS")
+		(uuid "3ec18d9d-cfae-4302-acf6-84e5975cc83a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MS548-10S"
+		(at 0 22 0)
+		(layer "F.Fab")
+		(uuid "44f564b4-eb80-495c-b993-789119aa1f2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45fb80bd-2907-4e7b-ac68-953c1de1e6ca")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1909633a-35ba-4409-964e-b1a869c0955e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -28.4 -21.4)
+		(end 28.4 21.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0a5b55e9-5259-4155-9069-c195f1406784")
+	)
+	(fp_rect
+		(start -27.4 -20.4)
+		(end 27.4 20.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4ea6b1e3-9dca-4036-bad9-103e8e6f6440")
+	)
+	(pad "1" smd rect
+		(at -27.15 0)
+		(size 1.5 38.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5fe2bbee-d8bc-4437-97e5-6b23236e0c90")
+	)
+	(pad "1" smd rect
+		(at 0 -20.15)
+		(size 55.8 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a072b03e-4434-47d1-9c61-4c8652f22d39")
+	)
+	(pad "1" smd rect
+		(at 0 20.15)
+		(size 55.8 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a94c55b3-c63a-4f66-bf4b-7fa88d5188da")
+	)
+	(pad "1" smd rect
+		(at 27.15 0)
+		(size 1.5 38.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "393a9ccb-aa90-42e4-be22-46fdb66d0678")
+	)
+	(embedded_fonts no)
+)

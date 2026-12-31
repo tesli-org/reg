@@ -1,0 +1,24 @@
+REG r2 module connector consistency check
+Regenerated connector JSON files from current schematic netlists.
+
+Pin   main J2         main J3         mod-cha J1      mod-chb J1      Result
+1     VPACK           VPACK           VPACK           NC              OK (allowed NC)
+2     GND             GND             GND             GND             OK
+3     +5V             +5V             +5V             +5V             OK
+4     GND             GND             GND             GND             OK
+5     +3V3            +3V3            +3V3            +3V3            OK
+6     GND             GND             GND             GND             OK
+7     RNG_OUT         RNG_OUT         RNG_OUT         RNG_OUT         OK
+8     GND             GND             GND             GND             OK
+9     CH_EN           CH_EN           CH_EN           CH_EN           OK
+10    SDA             SDA             SDA             SDA             OK
+11    SCL             SCL             SCL             SCL             OK
+12    GND             GND             GND             GND             OK
+
+Source nets:
+  main J2: 1=+VSW; 2=GND; 3=+5V; 4=GND; 5=+3V3; 6=GND; 7=/Module Slots A and B (BHR-12-VUA)/RNG_A; 8=GND; 9=/Module Slots A and B (BHR-12-VUA)/CH_EN_A; 10=/I2C0_SDA; 11=/I2C0_SCL; 12=GND
+  main J3: 1=+VSW; 2=GND; 3=+5V; 4=GND; 5=+3V3; 6=GND; 7=/Module Slots A and B (BHR-12-VUA)/RNG_B; 8=GND; 9=/Module Slots A and B (BHR-12-VUA)/CH_EN_B; 10=/I2C1_SDA; 11=/I2C1_SCL; 12=GND
+  mod-cha J1: 1=/VPACK; 2=GND; 3=+5V; 4=GND; 5=+3V3; 6=GND; 7=/RNG_OUT; 8=GND; 9=/CH_EN; 10=/SDA; 11=/SCL; 12=GND
+  mod-chb J1: 1=NC; 2=GND; 3=+5V; 4=GND; 5=+3V3; 6=GND; 7=/RNG_OUT; 8=GND; 9=/CH_EN; 10=/SDA; 11=/SCL; 12=GND
+
+PASS: all four connectors are identical pin by pin and match module-interface.md; the only exception is mod-chb J1 pin 1 (VPACK), which is NC.

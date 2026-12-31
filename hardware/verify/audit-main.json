@@ -1,0 +1,3509 @@
+{
+  "root": "/workspace/bohm/kicad/reg-v2/main/main.kicad_sch",
+  "files": [
+    "main.kicad_sch",
+    "power_in.kicad_sch",
+    "power_rails.kicad_sch",
+    "usb_iso.kicad_sch",
+    "mcu.kicad_sch",
+    "modules.kicad_sch",
+    "sensors.kicad_sch"
+  ],
+  "wire_through_pin": [
+    {
+      "file": "mcu.kicad_sch",
+      "wire": [
+        [
+          74.93,
+          130.81
+        ],
+        [
+          74.93,
+          144.78
+        ]
+      ],
+      "ref": "R19",
+      "pin": "2",
+      "pin_name": "~",
+      "at": [
+        74.93,
+        135.89
+      ],
+      "component": "10k",
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SS",
+      "kind": "contiguous collinear segments"
+    }
+  ],
+  "power_connections": [
+    {
+      "ref": "C13",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "+3V3",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C14",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "+3V3",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C17",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C18",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C19",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C20",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C21",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C22",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C63",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF (DNP)",
+      "net": "+3V3",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "C77",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "+3V3",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "D7",
+      "pin": "1",
+      "pin_name": "K",
+      "type": "passive",
+      "component": "BAT54W",
+      "net": "+3V3",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "FB1",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "600R@100M",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "5",
+      "pin_name": "Pin_5",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "+3V3",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "5",
+      "pin_name": "Pin_5",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "+3V3",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J7",
+      "pin": "1",
+      "pin_name": "VTref",
+      "type": "power_in",
+      "component": "SWD_10P",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "R18",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10k",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "R19",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10k",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "R22",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7k",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "R23",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7k",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "R60",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10k (DNP)",
+      "net": "+3V3",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "R90",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7k",
+      "net": "+3V3",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "R91",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7k",
+      "net": "+3V3",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "TP13",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "passive",
+      "component": "TP_3V3",
+      "net": "+3V3",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U20",
+      "pin": "5",
+      "pin_name": "Vdd",
+      "type": "power_in",
+      "component": "LIS3MDL (DNP)",
+      "net": "+3V3",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "U20",
+      "pin": "6",
+      "pin_name": "Vdd_IO",
+      "type": "power_in",
+      "component": "LIS3MDL (DNP)",
+      "net": "+3V3",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "U24",
+      "pin": "5",
+      "pin_name": "OUT",
+      "type": "power_out",
+      "component": "LP5907MFX-3.3",
+      "net": "+3V3",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U3",
+      "pin": "12",
+      "pin_name": "PIN",
+      "type": "input",
+      "component": "ADuM3160",
+      "net": "+3V3",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": [
+        "IC signal pin on positive rail"
+      ]
+    },
+    {
+      "ref": "U3",
+      "pin": "13",
+      "pin_name": "SPD",
+      "type": "input",
+      "component": "ADuM3160",
+      "net": "+3V3",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": [
+        "IC signal pin on positive rail"
+      ]
+    },
+    {
+      "ref": "U3",
+      "pin": "14",
+      "pin_name": "VDD2",
+      "type": "power_in",
+      "component": "ADuM3160",
+      "net": "+3V3",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "U3",
+      "pin": "16",
+      "pin_name": "VBUS2",
+      "type": "power_in",
+      "component": "ADuM3160",
+      "net": "+3V3",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "1",
+      "pin_name": "IOVDD",
+      "type": "power_in",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "10",
+      "pin_name": "IOVDD",
+      "type": "passive",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "22",
+      "pin_name": "IOVDD",
+      "type": "passive",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "33",
+      "pin_name": "IOVDD",
+      "type": "passive",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "42",
+      "pin_name": "IOVDD",
+      "type": "passive",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "44",
+      "pin_name": "VREG_IN",
+      "type": "power_in",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "48",
+      "pin_name": "USB_VDD",
+      "type": "power_in",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "49",
+      "pin_name": "IOVDD",
+      "type": "passive",
+      "component": "RP2040",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U5",
+      "pin": "8",
+      "pin_name": "VCC",
+      "type": "power_in",
+      "component": "W25Q16JVSS",
+      "net": "+3V3",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C73",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "22uF 10V",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C76",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "22uF 10V",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C78",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1uF",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "pin_name": "Pin_3",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "+5V",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "pin_name": "Pin_3",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "+5V",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "L1",
+      "pin": "2",
+      "pin_name": "2",
+      "type": "passive",
+      "component": "22uH",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "TP2",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "passive",
+      "component": "TP_5V",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U23",
+      "pin": "5",
+      "pin_name": "FB/VO",
+      "type": "input",
+      "component": "MAX17501F 5V PWM",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": [
+        "IC signal pin on positive rail"
+      ]
+    },
+    {
+      "ref": "U24",
+      "pin": "1",
+      "pin_name": "IN",
+      "type": "power_in",
+      "component": "LP5907MFX-3.3",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U24",
+      "pin": "3",
+      "pin_name": "EN",
+      "type": "input",
+      "component": "LP5907MFX-3.3",
+      "net": "+5V",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": [
+        "IC signal pin on positive rail"
+      ]
+    },
+    {
+      "ref": "C7",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "47uF 35V",
+      "net": "+VSW",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "C74",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7uF 50V",
+      "net": "+VSW",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C75",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7uF 50V",
+      "net": "+VSW",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C8",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "47uF 35V",
+      "net": "+VSW",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "pin_name": "Pin_1",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "+VSW",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "1",
+      "pin_name": "Pin_1",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "+VSW",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "R70",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1M 0.1%",
+      "net": "+VSW",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "R82",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1M 1%",
+      "net": "+VSW",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "R85",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1R 0.75W",
+      "net": "+VSW",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "TP1",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "passive",
+      "component": "TP_VSW",
+      "net": "+VSW",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "U23",
+      "pin": "2",
+      "pin_name": "VIN",
+      "type": "power_in",
+      "component": "MAX17501F 5V PWM",
+      "net": "+VSW",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C9",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10nF 1kV",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "S1",
+      "pin_name": "SHIELD",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "MH1",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "input",
+      "component": "M3_CHASSIS_1",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "MH2",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "input",
+      "component": "M3_CHASSIS_2",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "MH3",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "input",
+      "component": "M3_CHASSIS_3",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "MH4",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "input",
+      "component": "M3_CHASSIS_4",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "R10",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1M",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "R11",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "0R (STAR)",
+      "net": "/CHASSIS_GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C10",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C11",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C12",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "A1",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "A12",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "B1",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "B12",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "R12",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "5.1k",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "R13",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "5.1k",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "U3",
+      "pin": "2",
+      "pin_name": "GND1",
+      "type": "power_in",
+      "component": "ADuM3160",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "U3",
+      "pin": "8",
+      "pin_name": "GND1",
+      "type": "power_in",
+      "component": "ADuM3160",
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C10",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C11",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "A4",
+      "pin_name": "VBUS",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "A9",
+      "pin_name": "VBUS",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "B4",
+      "pin_name": "VBUS",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "J6",
+      "pin": "B9",
+      "pin_name": "VBUS",
+      "type": "passive",
+      "component": "USB_C_HOST_ISO",
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "U3",
+      "pin": "1",
+      "pin_name": "VBUS1",
+      "type": "power_in",
+      "component": "ADuM3160",
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C15",
+      "pin": "1",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1uF",
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "23",
+      "pin_name": "DVDD",
+      "type": "power_in",
+      "component": "RP2040",
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "45",
+      "pin_name": "VREG_VOUT",
+      "type": "power_out",
+      "component": "RP2040",
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "50",
+      "pin_name": "DVDD",
+      "type": "passive",
+      "component": "RP2040",
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C1",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "2.2uF 50V",
+      "net": "GND",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "C13",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "GND",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C14",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "GND",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "C15",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1uF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C16",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1uF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C17",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C18",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C19",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C20",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C21",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C22",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C23",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "15pF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C24",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "15pF",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "C62",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF (DNP)",
+      "net": "GND",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "C63",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF (DNP)",
+      "net": "GND",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "C7",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "47uF 35V",
+      "net": "GND",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "C70",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100nF",
+      "net": "GND",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "C72",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "2.2uF",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C73",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "22uF 10V",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C74",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7uF 50V",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C75",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "4.7uF 50V",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C76",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "22uF 10V",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C77",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10uF",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C78",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1uF",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C8",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "47uF 35V",
+      "net": "GND",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "C81",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "33nF",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "C9",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10nF 1kV",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "D6",
+      "pin": "2",
+      "pin_name": "A2",
+      "type": "passive",
+      "component": "SMAJ24A",
+      "net": "GND",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "pin_name": "Pin_1",
+      "type": "passive",
+      "component": "MAKITA_LXT_18V",
+      "net": "GND",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "12",
+      "pin_name": "Pin_12",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "pin_name": "Pin_2",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "pin_name": "Pin_4",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "6",
+      "pin_name": "Pin_6",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J2",
+      "pin": "8",
+      "pin_name": "Pin_8",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT A",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "12",
+      "pin_name": "Pin_12",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "2",
+      "pin_name": "Pin_2",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "4",
+      "pin_name": "Pin_4",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "6",
+      "pin_name": "Pin_6",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J3",
+      "pin": "8",
+      "pin_name": "Pin_8",
+      "type": "passive",
+      "component": "BHR-12-VUA SLOT B",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "J7",
+      "pin": "3",
+      "pin_name": "GND",
+      "type": "power_in",
+      "component": "SWD_10P",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "J7",
+      "pin": "5",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "SWD_10P",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "J7",
+      "pin": "9",
+      "pin_name": "GNDDetect",
+      "type": "passive",
+      "component": "SWD_10P",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "R10",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "1M",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "R11",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "0R (STAR)",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "R67",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "10k (DNP)",
+      "net": "GND",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "R71",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "143k 0.1%",
+      "net": "GND",
+      "sheet": "/Single Makita LXT 18V Input/",
+      "reasons": []
+    },
+    {
+      "ref": "R83",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "82.5k 1%",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "R94",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100k",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "R95",
+      "pin": "2",
+      "pin_name": "",
+      "type": "passive",
+      "component": "100k",
+      "net": "GND",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/",
+      "reasons": []
+    },
+    {
+      "ref": "SW1",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "passive",
+      "component": "RESET",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "SW2",
+      "pin": "1",
+      "pin_name": "1",
+      "type": "passive",
+      "component": "BOOTSEL",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U20",
+      "pin": "12",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "LIS3MDL (DNP)",
+      "net": "GND",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "U20",
+      "pin": "2",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "LIS3MDL (DNP)",
+      "net": "GND",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "U20",
+      "pin": "3",
+      "pin_name": "GND",
+      "type": "power_in",
+      "component": "LIS3MDL (DNP)",
+      "net": "GND",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/",
+      "reasons": []
+    },
+    {
+      "ref": "U23",
+      "pin": "1",
+      "pin_name": "PGND",
+      "type": "power_in",
+      "component": "MAX17501F 5V PWM",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U23",
+      "pin": "11",
+      "pin_name": "GND",
+      "type": "passive",
+      "component": "MAX17501F 5V PWM",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U23",
+      "pin": "9",
+      "pin_name": "GND",
+      "type": "power_in",
+      "component": "MAX17501F 5V PWM",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U24",
+      "pin": "2",
+      "pin_name": "GND",
+      "type": "power_in",
+      "component": "LP5907MFX-3.3",
+      "net": "GND",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/",
+      "reasons": []
+    },
+    {
+      "ref": "U3",
+      "pin": "15",
+      "pin_name": "GND2",
+      "type": "power_in",
+      "component": "ADuM3160",
+      "net": "GND",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "U3",
+      "pin": "9",
+      "pin_name": "GND2",
+      "type": "power_in",
+      "component": "ADuM3160",
+      "net": "GND",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/",
+      "reasons": []
+    },
+    {
+      "ref": "U4",
+      "pin": "19",
+      "pin_name": "TESTEN",
+      "type": "input",
+      "component": "RP2040",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": [
+        "IC non-ground pin on ground"
+      ]
+    },
+    {
+      "ref": "U4",
+      "pin": "57",
+      "pin_name": "GND",
+      "type": "power_in",
+      "component": "RP2040",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "U5",
+      "pin": "4",
+      "pin_name": "GND",
+      "type": "power_in",
+      "component": "W25Q16JVSS",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "Y1",
+      "pin": "2",
+      "pin_name": "2",
+      "type": "passive",
+      "component": "12MHz",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    },
+    {
+      "ref": "Y1",
+      "pin": "4",
+      "pin_name": "4",
+      "type": "passive",
+      "component": "12MHz",
+      "net": "GND",
+      "sheet": "/RP2040 MCU, Flash & Debug/",
+      "reasons": []
+    }
+  ],
+  "shorted_two_terminal": [],
+  "components": {
+    "C1": {
+      "value": "2.2uF 50V",
+      "lib": "Device:C",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "C7": {
+      "value": "47uF 35V",
+      "lib": "Device:C",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "C8": {
+      "value": "47uF 35V",
+      "lib": "Device:C",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "C70": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "D6": {
+      "value": "SMAJ24A",
+      "lib": "Device:D_TVS",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "D7": {
+      "value": "BAT54W",
+      "lib": "Device:D_Schottky",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "F1": {
+      "value": "1A TIME-LAG",
+      "lib": "Device:Fuse",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "J1": {
+      "value": "MAKITA_LXT_18V",
+      "lib": "Connector_Generic:Conn_01x02",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "R70": {
+      "value": "1M 0.1%",
+      "lib": "Device:R",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "R71": {
+      "value": "143k 0.1%",
+      "lib": "Device:R",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "TP1": {
+      "value": "TP_VSW",
+      "lib": "Connector:TestPoint",
+      "sheet": "/Single Makita LXT 18V Input/"
+    },
+    "C9": {
+      "value": "10nF 1kV",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C72": {
+      "value": "2.2uF",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C73": {
+      "value": "22uF 10V",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C74": {
+      "value": "4.7uF 50V",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C75": {
+      "value": "4.7uF 50V",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C76": {
+      "value": "22uF 10V",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C77": {
+      "value": "10uF",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C78": {
+      "value": "1uF",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C81": {
+      "value": "33nF",
+      "lib": "Device:C",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "L1": {
+      "value": "22uH",
+      "lib": "Device:L",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "MH1": {
+      "value": "M3_CHASSIS_1",
+      "lib": "Mechanical:MountingHole_Pad",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "MH2": {
+      "value": "M3_CHASSIS_2",
+      "lib": "Mechanical:MountingHole_Pad",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "MH3": {
+      "value": "M3_CHASSIS_3",
+      "lib": "Mechanical:MountingHole_Pad",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "MH4": {
+      "value": "M3_CHASSIS_4",
+      "lib": "Mechanical:MountingHole_Pad",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "R10": {
+      "value": "1M",
+      "lib": "Device:R",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "R11": {
+      "value": "0R (STAR)",
+      "lib": "Device:R",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "R82": {
+      "value": "1M 1%",
+      "lib": "Device:R",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "R83": {
+      "value": "82.5k 1%",
+      "lib": "Device:R",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "R85": {
+      "value": "1R 0.75W",
+      "lib": "Device:R",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "SW3": {
+      "value": "MAIN_PWR",
+      "lib": "Switch:SW_SPST",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "TP2": {
+      "value": "TP_5V",
+      "lib": "Connector:TestPoint",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "TP13": {
+      "value": "TP_3V3",
+      "lib": "Connector:TestPoint",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "U23": {
+      "value": "MAX17501F 5V PWM",
+      "lib": "Regulator_Switching:MAX17501FxTB",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "U24": {
+      "value": "LP5907MFX-3.3",
+      "lib": "Regulator_Linear:LP5907MFX-3.3",
+      "sheet": "/Main Switch, 5V Buck, 3V3, Chassis/"
+    },
+    "C10": {
+      "value": "10uF",
+      "lib": "Device:C",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "C11": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "C12": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "C13": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "C14": {
+      "value": "10uF",
+      "lib": "Device:C",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "J6": {
+      "value": "USB_C_HOST_ISO",
+      "lib": "Connector:USB_C_Receptacle_USB2.0_16P",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "R12": {
+      "value": "5.1k",
+      "lib": "Device:R",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "R13": {
+      "value": "5.1k",
+      "lib": "Device:R",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "R14": {
+      "value": "24R",
+      "lib": "Device:R",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "R15": {
+      "value": "24R",
+      "lib": "Device:R",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "R16": {
+      "value": "24R",
+      "lib": "Device:R",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "R17": {
+      "value": "24R",
+      "lib": "Device:R",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "U3": {
+      "value": "ADuM3160",
+      "lib": "Interface_USB:ADUM3160",
+      "sheet": "/Galvanic USB Isolation (ADuM3160)/"
+    },
+    "C15": {
+      "value": "1uF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C16": {
+      "value": "1uF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C17": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C18": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C19": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C20": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C21": {
+      "value": "10uF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C22": {
+      "value": "100nF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C23": {
+      "value": "15pF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "C24": {
+      "value": "15pF",
+      "lib": "Device:C",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "FB1": {
+      "value": "600R@100M",
+      "lib": "Device:FerriteBead",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "J7": {
+      "value": "SWD_10P",
+      "lib": "Connector:Conn_ARM_JTAG_SWD_10",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "R18": {
+      "value": "10k",
+      "lib": "Device:R",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "R19": {
+      "value": "10k",
+      "lib": "Device:R",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "R20": {
+      "value": "1k",
+      "lib": "Device:R",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "R21": {
+      "value": "1k",
+      "lib": "Device:R",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "R22": {
+      "value": "4.7k",
+      "lib": "Device:R",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "R23": {
+      "value": "4.7k",
+      "lib": "Device:R",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "SW1": {
+      "value": "RESET",
+      "lib": "Switch:SW_Push",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "SW2": {
+      "value": "BOOTSEL",
+      "lib": "Switch:SW_Push",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "U4": {
+      "value": "RP2040",
+      "lib": "MCU_RaspberryPi:RP2040",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "U5": {
+      "value": "W25Q16JVSS",
+      "lib": "Memory_Flash:W25Q16JVSS",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "Y1": {
+      "value": "12MHz",
+      "lib": "Device:Crystal_GND24",
+      "sheet": "/RP2040 MCU, Flash & Debug/"
+    },
+    "J2": {
+      "value": "BHR-12-VUA SLOT A",
+      "lib": "Connector_Generic:Conn_02x06_Odd_Even",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/"
+    },
+    "J3": {
+      "value": "BHR-12-VUA SLOT B",
+      "lib": "Connector_Generic:Conn_02x06_Odd_Even",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/"
+    },
+    "R90": {
+      "value": "4.7k",
+      "lib": "Device:R",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/"
+    },
+    "R91": {
+      "value": "4.7k",
+      "lib": "Device:R",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/"
+    },
+    "R94": {
+      "value": "100k",
+      "lib": "Device:R",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/"
+    },
+    "R95": {
+      "value": "100k",
+      "lib": "Device:R",
+      "sheet": "/Module Slots A and B (BHR-12-VUA)/"
+    },
+    "C62": {
+      "value": "100nF (DNP)",
+      "lib": "Device:C",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/"
+    },
+    "C63": {
+      "value": "100nF (DNP)",
+      "lib": "Device:C",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/"
+    },
+    "R60": {
+      "value": "10k (DNP)",
+      "lib": "Device:R",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/"
+    },
+    "R67": {
+      "value": "10k (DNP)",
+      "lib": "Device:R",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/"
+    },
+    "U20": {
+      "value": "LIS3MDL (DNP)",
+      "lib": "Sensor_Magnetic:LIS3MDL",
+      "sheet": "/Sensors (optional LIS3MDL on I2C0)/"
+    }
+  },
+  "pins": {
+    "C13.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C14.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C17.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C18.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C19.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C20.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C21.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C22.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C63.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "C77.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "D7.1": {
+      "net": "+3V3",
+      "name": "K",
+      "type": "passive"
+    },
+    "FB1.2": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "J2.5": {
+      "net": "+3V3",
+      "name": "Pin_5",
+      "type": "passive"
+    },
+    "J3.5": {
+      "net": "+3V3",
+      "name": "Pin_5",
+      "type": "passive"
+    },
+    "J7.1": {
+      "net": "+3V3",
+      "name": "VTref",
+      "type": "power_in"
+    },
+    "R18.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "R19.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "R22.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "R23.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "R60.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "R90.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "R91.1": {
+      "net": "+3V3",
+      "name": "",
+      "type": "passive"
+    },
+    "TP13.1": {
+      "net": "+3V3",
+      "name": "1",
+      "type": "passive"
+    },
+    "U20.5": {
+      "net": "+3V3",
+      "name": "Vdd",
+      "type": "power_in"
+    },
+    "U20.6": {
+      "net": "+3V3",
+      "name": "Vdd_IO",
+      "type": "power_in"
+    },
+    "U24.5": {
+      "net": "+3V3",
+      "name": "OUT",
+      "type": "power_out"
+    },
+    "U3.12": {
+      "net": "+3V3",
+      "name": "PIN",
+      "type": "input"
+    },
+    "U3.13": {
+      "net": "+3V3",
+      "name": "SPD",
+      "type": "input"
+    },
+    "U3.14": {
+      "net": "+3V3",
+      "name": "VDD2",
+      "type": "power_in"
+    },
+    "U3.16": {
+      "net": "+3V3",
+      "name": "VBUS2",
+      "type": "power_in"
+    },
+    "U4.1": {
+      "net": "+3V3",
+      "name": "IOVDD",
+      "type": "power_in"
+    },
+    "U4.10": {
+      "net": "+3V3",
+      "name": "IOVDD",
+      "type": "passive"
+    },
+    "U4.22": {
+      "net": "+3V3",
+      "name": "IOVDD",
+      "type": "passive"
+    },
+    "U4.33": {
+      "net": "+3V3",
+      "name": "IOVDD",
+      "type": "passive"
+    },
+    "U4.42": {
+      "net": "+3V3",
+      "name": "IOVDD",
+      "type": "passive"
+    },
+    "U4.44": {
+      "net": "+3V3",
+      "name": "VREG_IN",
+      "type": "power_in"
+    },
+    "U4.48": {
+      "net": "+3V3",
+      "name": "USB_VDD",
+      "type": "power_in"
+    },
+    "U4.49": {
+      "net": "+3V3",
+      "name": "IOVDD",
+      "type": "passive"
+    },
+    "U5.8": {
+      "net": "+3V3",
+      "name": "VCC",
+      "type": "power_in"
+    },
+    "C73.1": {
+      "net": "+5V",
+      "name": "",
+      "type": "passive"
+    },
+    "C76.1": {
+      "net": "+5V",
+      "name": "",
+      "type": "passive"
+    },
+    "C78.1": {
+      "net": "+5V",
+      "name": "",
+      "type": "passive"
+    },
+    "J2.3": {
+      "net": "+5V",
+      "name": "Pin_3",
+      "type": "passive"
+    },
+    "J3.3": {
+      "net": "+5V",
+      "name": "Pin_3",
+      "type": "passive"
+    },
+    "L1.2": {
+      "net": "+5V",
+      "name": "2",
+      "type": "passive"
+    },
+    "TP2.1": {
+      "net": "+5V",
+      "name": "1",
+      "type": "passive"
+    },
+    "U23.5": {
+      "net": "+5V",
+      "name": "FB/VO",
+      "type": "input"
+    },
+    "U24.1": {
+      "net": "+5V",
+      "name": "IN",
+      "type": "power_in"
+    },
+    "U24.3": {
+      "net": "+5V",
+      "name": "EN",
+      "type": "input"
+    },
+    "C7.1": {
+      "net": "+VSW",
+      "name": "",
+      "type": "passive"
+    },
+    "C74.1": {
+      "net": "+VSW",
+      "name": "",
+      "type": "passive"
+    },
+    "C75.1": {
+      "net": "+VSW",
+      "name": "",
+      "type": "passive"
+    },
+    "C8.1": {
+      "net": "+VSW",
+      "name": "",
+      "type": "passive"
+    },
+    "J2.1": {
+      "net": "+VSW",
+      "name": "Pin_1",
+      "type": "passive"
+    },
+    "J3.1": {
+      "net": "+VSW",
+      "name": "Pin_1",
+      "type": "passive"
+    },
+    "R70.1": {
+      "net": "+VSW",
+      "name": "",
+      "type": "passive"
+    },
+    "R82.1": {
+      "net": "+VSW",
+      "name": "",
+      "type": "passive"
+    },
+    "R85.2": {
+      "net": "+VSW",
+      "name": "",
+      "type": "passive"
+    },
+    "TP1.1": {
+      "net": "+VSW",
+      "name": "1",
+      "type": "passive"
+    },
+    "U23.2": {
+      "net": "+VSW",
+      "name": "VIN",
+      "type": "power_in"
+    },
+    "C9.1": {
+      "net": "/CHASSIS_GND",
+      "name": "",
+      "type": "passive"
+    },
+    "J6.S1": {
+      "net": "/CHASSIS_GND",
+      "name": "SHIELD",
+      "type": "passive"
+    },
+    "MH1.1": {
+      "net": "/CHASSIS_GND",
+      "name": "1",
+      "type": "input"
+    },
+    "MH2.1": {
+      "net": "/CHASSIS_GND",
+      "name": "1",
+      "type": "input"
+    },
+    "MH3.1": {
+      "net": "/CHASSIS_GND",
+      "name": "1",
+      "type": "input"
+    },
+    "MH4.1": {
+      "net": "/CHASSIS_GND",
+      "name": "1",
+      "type": "input"
+    },
+    "R10.1": {
+      "net": "/CHASSIS_GND",
+      "name": "",
+      "type": "passive"
+    },
+    "R11.1": {
+      "net": "/CHASSIS_GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C10.2": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "",
+      "type": "passive"
+    },
+    "C11.2": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "",
+      "type": "passive"
+    },
+    "C12.2": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "",
+      "type": "passive"
+    },
+    "J6.A1": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "GND",
+      "type": "passive"
+    },
+    "J6.A12": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "GND",
+      "type": "passive"
+    },
+    "J6.B1": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "GND",
+      "type": "passive"
+    },
+    "J6.B12": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "GND",
+      "type": "passive"
+    },
+    "R12.2": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "",
+      "type": "passive"
+    },
+    "R13.2": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "",
+      "type": "passive"
+    },
+    "U3.2": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "GND1",
+      "type": "power_in"
+    },
+    "U3.8": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/GND_HOST",
+      "name": "GND1",
+      "type": "power_in"
+    },
+    "C10.1": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "name": "",
+      "type": "passive"
+    },
+    "C11.1": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "name": "",
+      "type": "passive"
+    },
+    "J6.A4": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "name": "VBUS",
+      "type": "passive"
+    },
+    "J6.A9": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "name": "VBUS",
+      "type": "passive"
+    },
+    "J6.B4": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "name": "VBUS",
+      "type": "passive"
+    },
+    "J6.B9": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "name": "VBUS",
+      "type": "passive"
+    },
+    "U3.1": {
+      "net": "/Galvanic USB Isolation (ADuM3160)/VBUS_HOST",
+      "name": "VBUS1",
+      "type": "power_in"
+    },
+    "J2.11": {
+      "net": "/I2C0_SCL",
+      "name": "Pin_11",
+      "type": "passive"
+    },
+    "R23.2": {
+      "net": "/I2C0_SCL",
+      "name": "",
+      "type": "passive"
+    },
+    "U20.1": {
+      "net": "/I2C0_SCL",
+      "name": "SCL/SPC",
+      "type": "input"
+    },
+    "U4.7": {
+      "net": "/I2C0_SCL",
+      "name": "GPIO5",
+      "type": "bidirectional"
+    },
+    "J2.10": {
+      "net": "/I2C0_SDA",
+      "name": "Pin_10",
+      "type": "passive"
+    },
+    "R22.2": {
+      "net": "/I2C0_SDA",
+      "name": "",
+      "type": "passive"
+    },
+    "U20.11": {
+      "net": "/I2C0_SDA",
+      "name": "SDA/SDI/SDO",
+      "type": "bidirectional"
+    },
+    "U4.6": {
+      "net": "/I2C0_SDA",
+      "name": "GPIO4",
+      "type": "bidirectional"
+    },
+    "J3.11": {
+      "net": "/I2C1_SCL",
+      "name": "Pin_11",
+      "type": "passive"
+    },
+    "R91.2": {
+      "net": "/I2C1_SCL",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.9": {
+      "net": "/I2C1_SCL",
+      "name": "GPIO7",
+      "type": "bidirectional"
+    },
+    "J3.10": {
+      "net": "/I2C1_SDA",
+      "name": "Pin_10",
+      "type": "passive"
+    },
+    "R90.2": {
+      "net": "/I2C1_SDA",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.8": {
+      "net": "/I2C1_SDA",
+      "name": "GPIO6",
+      "type": "bidirectional"
+    },
+    "L1.1": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/BUCK_LX",
+      "name": "1",
+      "type": "passive"
+    },
+    "U23.10": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/BUCK_LX",
+      "name": "LX",
+      "type": "power_out"
+    },
+    "C81.1": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/BUCK_SS",
+      "name": "",
+      "type": "passive"
+    },
+    "U23.6": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/BUCK_SS",
+      "name": "SS",
+      "type": "passive"
+    },
+    "C72.1": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/BUCK_VCC",
+      "name": "",
+      "type": "passive"
+    },
+    "U23.4": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/BUCK_VCC",
+      "name": "VCC",
+      "type": "power_out"
+    },
+    "R85.1": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/SW3_OUT",
+      "name": "",
+      "type": "passive"
+    },
+    "SW3.2": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/SW3_OUT",
+      "name": "B",
+      "type": "passive"
+    },
+    "R82.2": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/UVLO_EN",
+      "name": "",
+      "type": "passive"
+    },
+    "R83.1": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/UVLO_EN",
+      "name": "",
+      "type": "passive"
+    },
+    "U23.3": {
+      "net": "/Main Switch, 5V Buck, 3V3, Chassis/UVLO_EN",
+      "name": "EN/UVLO",
+      "type": "input"
+    },
+    "J2.9": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/CH_EN_A",
+      "name": "Pin_9",
+      "type": "passive"
+    },
+    "U4.11": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/CH_EN_A",
+      "name": "GPIO8",
+      "type": "bidirectional"
+    },
+    "J3.9": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/CH_EN_B",
+      "name": "Pin_9",
+      "type": "passive"
+    },
+    "U4.12": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/CH_EN_B",
+      "name": "GPIO9",
+      "type": "bidirectional"
+    },
+    "J2.7": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/RNG_A",
+      "name": "Pin_7",
+      "type": "passive"
+    },
+    "R94.1": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/RNG_A",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.4": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/RNG_A",
+      "name": "GPIO2",
+      "type": "bidirectional"
+    },
+    "J3.7": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/RNG_B",
+      "name": "Pin_7",
+      "type": "passive"
+    },
+    "R95.1": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/RNG_B",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.5": {
+      "net": "/Module Slots A and B (BHR-12-VUA)/RNG_B",
+      "name": "GPIO3",
+      "type": "bidirectional"
+    },
+    "C70.1": {
+      "net": "/PACK_ADC",
+      "name": "",
+      "type": "passive"
+    },
+    "D7.2": {
+      "net": "/PACK_ADC",
+      "name": "A",
+      "type": "passive"
+    },
+    "R70.2": {
+      "net": "/PACK_ADC",
+      "name": "",
+      "type": "passive"
+    },
+    "R71.1": {
+      "net": "/PACK_ADC",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.38": {
+      "net": "/PACK_ADC",
+      "name": "GPIO26_ADC0",
+      "type": "bidirectional"
+    },
+    "C15.1": {
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.23": {
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "name": "DVDD",
+      "type": "power_in"
+    },
+    "U4.45": {
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "name": "VREG_VOUT",
+      "type": "power_out"
+    },
+    "U4.50": {
+      "net": "/RP2040 MCU, Flash & Debug/+1V1_CORE",
+      "name": "DVDD",
+      "type": "passive"
+    },
+    "U4.52": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SCLK",
+      "name": "QSPI_SCLK",
+      "type": "output"
+    },
+    "U5.6": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SCLK",
+      "name": "CLK",
+      "type": "input"
+    },
+    "U4.53": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD0",
+      "name": "QSPI_SD0",
+      "type": "bidirectional"
+    },
+    "U5.5": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD0",
+      "name": "DI/IO_{0}",
+      "type": "bidirectional"
+    },
+    "U4.55": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD1",
+      "name": "QSPI_SD1",
+      "type": "bidirectional"
+    },
+    "U5.2": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD1",
+      "name": "DO/IO_{1}",
+      "type": "bidirectional"
+    },
+    "U4.54": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD2",
+      "name": "QSPI_SD2",
+      "type": "bidirectional"
+    },
+    "U5.3": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD2",
+      "name": "~{WP}/IO_{2}",
+      "type": "bidirectional"
+    },
+    "U4.51": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD3",
+      "name": "QSPI_SD3",
+      "type": "bidirectional"
+    },
+    "U5.7": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SD3",
+      "name": "~{HOLD}/~{RESET}/IO_{3}",
+      "type": "bidirectional"
+    },
+    "R19.2": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SS",
+      "name": "",
+      "type": "passive"
+    },
+    "R20.1": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SS",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.56": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SS",
+      "name": "QSPI_SS",
+      "type": "bidirectional"
+    },
+    "U5.1": {
+      "net": "/RP2040 MCU, Flash & Debug/QSPI_SS",
+      "name": "~{CS}",
+      "type": "input"
+    },
+    "J7.4": {
+      "net": "/RP2040 MCU, Flash & Debug/SWCLK",
+      "name": "SWCLK/TCK",
+      "type": "output"
+    },
+    "U4.24": {
+      "net": "/RP2040 MCU, Flash & Debug/SWCLK",
+      "name": "SWCLK",
+      "type": "input"
+    },
+    "J7.2": {
+      "net": "/RP2040 MCU, Flash & Debug/SWDIO",
+      "name": "SWDIO/TMS",
+      "type": "bidirectional"
+    },
+    "U4.25": {
+      "net": "/RP2040 MCU, Flash & Debug/SWDIO",
+      "name": "SWD",
+      "type": "bidirectional"
+    },
+    "C23.1": {
+      "net": "/RP2040 MCU, Flash & Debug/XIN",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.20": {
+      "net": "/RP2040 MCU, Flash & Debug/XIN",
+      "name": "XIN",
+      "type": "input"
+    },
+    "Y1.1": {
+      "net": "/RP2040 MCU, Flash & Debug/XIN",
+      "name": "1",
+      "type": "passive"
+    },
+    "R21.2": {
+      "net": "/RP2040 MCU, Flash & Debug/XOUT",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.21": {
+      "net": "/RP2040 MCU, Flash & Debug/XOUT",
+      "name": "XOUT",
+      "type": "passive"
+    },
+    "F1.1": {
+      "net": "/Single Makita LXT 18V Input/PACK_POS",
+      "name": "",
+      "type": "passive"
+    },
+    "J1.2": {
+      "net": "/Single Makita LXT 18V Input/PACK_POS",
+      "name": "Pin_2",
+      "type": "passive"
+    },
+    "R17.2": {
+      "net": "/USB_DM",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.46": {
+      "net": "/USB_DM",
+      "name": "USB_DM",
+      "type": "bidirectional"
+    },
+    "R16.2": {
+      "net": "/USB_DP",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.47": {
+      "net": "/USB_DP",
+      "name": "USB_DP",
+      "type": "bidirectional"
+    },
+    "C1.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C13.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C14.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C15.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C16.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C17.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C18.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C19.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C20.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C21.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C22.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C23.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C24.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C62.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C63.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C7.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C70.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C72.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C73.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C74.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C75.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C76.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C77.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C78.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C8.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C81.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "C9.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "D6.2": {
+      "net": "GND",
+      "name": "A2",
+      "type": "passive"
+    },
+    "J1.1": {
+      "net": "GND",
+      "name": "Pin_1",
+      "type": "passive"
+    },
+    "J2.12": {
+      "net": "GND",
+      "name": "Pin_12",
+      "type": "passive"
+    },
+    "J2.2": {
+      "net": "GND",
+      "name": "Pin_2",
+      "type": "passive"
+    },
+    "J2.4": {
+      "net": "GND",
+      "name": "Pin_4",
+      "type": "passive"
+    },
+    "J2.6": {
+      "net": "GND",
+      "name": "Pin_6",
+      "type": "passive"
+    },
+    "J2.8": {
+      "net": "GND",
+      "name": "Pin_8",
+      "type": "passive"
+    },
+    "J3.12": {
+      "net": "GND",
+      "name": "Pin_12",
+      "type": "passive"
+    },
+    "J3.2": {
+      "net": "GND",
+      "name": "Pin_2",
+      "type": "passive"
+    },
+    "J3.4": {
+      "net": "GND",
+      "name": "Pin_4",
+      "type": "passive"
+    },
+    "J3.6": {
+      "net": "GND",
+      "name": "Pin_6",
+      "type": "passive"
+    },
+    "J3.8": {
+      "net": "GND",
+      "name": "Pin_8",
+      "type": "passive"
+    },
+    "J7.3": {
+      "net": "GND",
+      "name": "GND",
+      "type": "power_in"
+    },
+    "J7.5": {
+      "net": "GND",
+      "name": "GND",
+      "type": "passive"
+    },
+    "J7.9": {
+      "net": "GND",
+      "name": "GNDDetect",
+      "type": "passive"
+    },
+    "R10.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "R11.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "R67.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "R71.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "R83.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "R94.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "R95.2": {
+      "net": "GND",
+      "name": "",
+      "type": "passive"
+    },
+    "SW1.1": {
+      "net": "GND",
+      "name": "1",
+      "type": "passive"
+    },
+    "SW2.1": {
+      "net": "GND",
+      "name": "1",
+      "type": "passive"
+    },
+    "U20.12": {
+      "net": "GND",
+      "name": "GND",
+      "type": "passive"
+    },
+    "U20.2": {
+      "net": "GND",
+      "name": "GND",
+      "type": "passive"
+    },
+    "U20.3": {
+      "net": "GND",
+      "name": "GND",
+      "type": "power_in"
+    },
+    "U23.1": {
+      "net": "GND",
+      "name": "PGND",
+      "type": "power_in"
+    },
+    "U23.11": {
+      "net": "GND",
+      "name": "GND",
+      "type": "passive"
+    },
+    "U23.9": {
+      "net": "GND",
+      "name": "GND",
+      "type": "power_in"
+    },
+    "U24.2": {
+      "net": "GND",
+      "name": "GND",
+      "type": "power_in"
+    },
+    "U3.15": {
+      "net": "GND",
+      "name": "GND2",
+      "type": "power_in"
+    },
+    "U3.9": {
+      "net": "GND",
+      "name": "GND2",
+      "type": "power_in"
+    },
+    "U4.19": {
+      "net": "GND",
+      "name": "TESTEN",
+      "type": "input"
+    },
+    "U4.57": {
+      "net": "GND",
+      "name": "GND",
+      "type": "power_in"
+    },
+    "U5.4": {
+      "net": "GND",
+      "name": "GND",
+      "type": "power_in"
+    },
+    "Y1.2": {
+      "net": "GND",
+      "name": "2",
+      "type": "passive"
+    },
+    "Y1.4": {
+      "net": "GND",
+      "name": "4",
+      "type": "passive"
+    },
+    "C24.1": {
+      "net": "Net-(C24-Pad1)",
+      "name": "",
+      "type": "passive"
+    },
+    "R21.1": {
+      "net": "Net-(C24-Pad1)",
+      "name": "",
+      "type": "passive"
+    },
+    "Y1.3": {
+      "net": "Net-(C24-Pad1)",
+      "name": "3",
+      "type": "passive"
+    },
+    "J6.A5": {
+      "net": "Net-(J6-CC1)",
+      "name": "CC1",
+      "type": "bidirectional"
+    },
+    "R12.1": {
+      "net": "Net-(J6-CC1)",
+      "name": "",
+      "type": "passive"
+    },
+    "J6.B5": {
+      "net": "Net-(J6-CC2)",
+      "name": "CC2",
+      "type": "bidirectional"
+    },
+    "R13.1": {
+      "net": "Net-(J6-CC2)",
+      "name": "",
+      "type": "passive"
+    },
+    "J6.A6": {
+      "net": "Net-(J6-D+-PadA6)",
+      "name": "D+",
+      "type": "bidirectional"
+    },
+    "J6.B6": {
+      "net": "Net-(J6-D+-PadA6)",
+      "name": "D+",
+      "type": "bidirectional"
+    },
+    "R14.1": {
+      "net": "Net-(J6-D+-PadA6)",
+      "name": "",
+      "type": "passive"
+    },
+    "J6.A7": {
+      "net": "Net-(J6-D--PadA7)",
+      "name": "D-",
+      "type": "bidirectional"
+    },
+    "J6.B7": {
+      "net": "Net-(J6-D--PadA7)",
+      "name": "D-",
+      "type": "bidirectional"
+    },
+    "R15.1": {
+      "net": "Net-(J6-D--PadA7)",
+      "name": "",
+      "type": "passive"
+    },
+    "R20.2": {
+      "net": "Net-(R20-Pad2)",
+      "name": "",
+      "type": "passive"
+    },
+    "SW2.2": {
+      "net": "Net-(R20-Pad2)",
+      "name": "2",
+      "type": "passive"
+    },
+    "R16.1": {
+      "net": "Net-(U3-DD+)",
+      "name": "",
+      "type": "passive"
+    },
+    "U3.10": {
+      "net": "Net-(U3-DD+)",
+      "name": "DD+",
+      "type": "bidirectional"
+    },
+    "R17.1": {
+      "net": "Net-(U3-DD-)",
+      "name": "",
+      "type": "passive"
+    },
+    "U3.11": {
+      "net": "Net-(U3-DD-)",
+      "name": "DD-",
+      "type": "bidirectional"
+    },
+    "C12.1": {
+      "net": "Net-(U3-PDEN)",
+      "name": "",
+      "type": "passive"
+    },
+    "U3.3": {
+      "net": "Net-(U3-PDEN)",
+      "name": "VDD1",
+      "type": "power_in"
+    },
+    "U3.4": {
+      "net": "Net-(U3-PDEN)",
+      "name": "PDEN",
+      "type": "input"
+    },
+    "U3.5": {
+      "net": "Net-(U3-PDEN)",
+      "name": "SPU",
+      "type": "input"
+    },
+    "R14.2": {
+      "net": "Net-(U3-UD+)",
+      "name": "",
+      "type": "passive"
+    },
+    "U3.7": {
+      "net": "Net-(U3-UD+)",
+      "name": "UD+",
+      "type": "bidirectional"
+    },
+    "R15.2": {
+      "net": "Net-(U3-UD-)",
+      "name": "",
+      "type": "passive"
+    },
+    "U3.6": {
+      "net": "Net-(U3-UD-)",
+      "name": "UD-",
+      "type": "bidirectional"
+    },
+    "C16.1": {
+      "net": "Net-(U4-ADC_AVDD)",
+      "name": "",
+      "type": "passive"
+    },
+    "FB1.1": {
+      "net": "Net-(U4-ADC_AVDD)",
+      "name": "",
+      "type": "passive"
+    },
+    "U4.43": {
+      "net": "Net-(U4-ADC_AVDD)",
+      "name": "ADC_AVDD",
+      "type": "power_in"
+    },
+    "R18.2": {
+      "net": "Net-(U4-RUN)",
+      "name": "",
+      "type": "passive"
+    },
+    "SW1.2": {
+      "net": "Net-(U4-RUN)",
+      "name": "2",
+      "type": "passive"
+    },
+    "U4.26": {
+      "net": "Net-(U4-RUN)",
+      "name": "RUN",
+      "type": "input"
+    },
+    "C62.1": {
+      "net": "Net-(U20-C1)",
+      "name": "",
+      "type": "passive"
+    },
+    "U20.4": {
+      "net": "Net-(U20-C1)",
+      "name": "C1",
+      "type": "power_out"
+    },
+    "R67.1": {
+      "net": "Net-(U20-SDO/SA1)",
+      "name": "",
+      "type": "passive"
+    },
+    "U20.9": {
+      "net": "Net-(U20-SDO/SA1)",
+      "name": "SDO/SA1",
+      "type": "bidirectional"
+    },
+    "R60.2": {
+      "net": "Net-(U20-~{CS})",
+      "name": "",
+      "type": "passive"
+    },
+    "U20.10": {
+      "net": "Net-(U20-~{CS})",
+      "name": "~{CS}",
+      "type": "input"
+    },
+    "C1.1": {
+      "net": "PACK_FUSED",
+      "name": "",
+      "type": "passive"
+    },
+    "D6.1": {
+      "net": "PACK_FUSED",
+      "name": "A1",
+      "type": "passive"
+    },
+    "F1.2": {
+      "net": "PACK_FUSED",
+      "name": "",
+      "type": "passive"
+    },
+    "SW3.1": {
+      "net": "PACK_FUSED",
+      "name": "A",
+      "type": "passive"
+    },
+    "J6.A8": {
+      "net": "unconnected-(J6-SBU1-PadA8)",
+      "name": "SBU1",
+      "type": "bidirectional+no_connect"
+    },
+    "J6.B8": {
+      "net": "unconnected-(J6-SBU2-PadB8)",
+      "name": "SBU2",
+      "type": "bidirectional+no_connect"
+    },
+    "J7.7": {
+      "net": "unconnected-(J7-KEY-Pad7)",
+      "name": "KEY",
+      "type": "no_connect"
+    },
+    "J7.8": {
+      "net": "unconnected-(J7-NC/TDI-Pad8)",
+      "name": "NC/TDI",
+      "type": "output+no_connect"
+    },
+    "J7.6": {
+      "net": "unconnected-(J7-SWO/TDO-Pad6)",
+      "name": "SWO/TDO",
+      "type": "input+no_connect"
+    },
+    "J7.10": {
+      "net": "unconnected-(J7-~{RESET}-Pad10)",
+      "name": "~{RESET}",
+      "type": "open_collector+no_connect"
+    },
+    "U4.2": {
+      "net": "unconnected-(U4-GPIO0-Pad2)",
+      "name": "GPIO0",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.3": {
+      "net": "unconnected-(U4-GPIO1-Pad3)",
+      "name": "GPIO1",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.13": {
+      "net": "unconnected-(U4-GPIO10-Pad13)",
+      "name": "GPIO10",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.14": {
+      "net": "unconnected-(U4-GPIO11-Pad14)",
+      "name": "GPIO11",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.15": {
+      "net": "unconnected-(U4-GPIO12-Pad15)",
+      "name": "GPIO12",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.16": {
+      "net": "unconnected-(U4-GPIO13-Pad16)",
+      "name": "GPIO13",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.17": {
+      "net": "unconnected-(U4-GPIO14-Pad17)",
+      "name": "GPIO14",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.18": {
+      "net": "unconnected-(U4-GPIO15-Pad18)",
+      "name": "GPIO15",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.27": {
+      "net": "unconnected-(U4-GPIO16-Pad27)",
+      "name": "GPIO16",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.28": {
+      "net": "unconnected-(U4-GPIO17-Pad28)",
+      "name": "GPIO17",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.29": {
+      "net": "unconnected-(U4-GPIO18-Pad29)",
+      "name": "GPIO18",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.30": {
+      "net": "unconnected-(U4-GPIO19-Pad30)",
+      "name": "GPIO19",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.31": {
+      "net": "unconnected-(U4-GPIO20-Pad31)",
+      "name": "GPIO20",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.32": {
+      "net": "unconnected-(U4-GPIO21-Pad32)",
+      "name": "GPIO21",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.34": {
+      "net": "unconnected-(U4-GPIO22-Pad34)",
+      "name": "GPIO22",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.35": {
+      "net": "unconnected-(U4-GPIO23-Pad35)",
+      "name": "GPIO23",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.36": {
+      "net": "unconnected-(U4-GPIO24-Pad36)",
+      "name": "GPIO24",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.37": {
+      "net": "unconnected-(U4-GPIO25-Pad37)",
+      "name": "GPIO25",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.39": {
+      "net": "unconnected-(U4-GPIO27_ADC1-Pad39)",
+      "name": "GPIO27_ADC1",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.40": {
+      "net": "unconnected-(U4-GPIO28_ADC2-Pad40)",
+      "name": "GPIO28_ADC2",
+      "type": "bidirectional+no_connect"
+    },
+    "U4.41": {
+      "net": "unconnected-(U4-GPIO29_ADC3-Pad41)",
+      "name": "GPIO29_ADC3",
+      "type": "bidirectional+no_connect"
+    },
+    "U20.8": {
+      "net": "unconnected-(U20-DRDY-Pad8)",
+      "name": "DRDY",
+      "type": "output+no_connect"
+    },
+    "U20.7": {
+      "net": "unconnected-(U20-INT-Pad7)",
+      "name": "INT",
+      "type": "output+no_connect"
+    },
+    "U23.7": {
+      "net": "unconnected-(U23-NC-Pad7)",
+      "name": "NC",
+      "type": "no_connect"
+    },
+    "U23.8": {
+      "net": "unconnected-(U23-~{RESET}-Pad8)",
+      "name": "~{RESET}",
+      "type": "open_collector+no_connect"
+    },
+    "U24.4": {
+      "net": "unconnected-(U24-NC-Pad4)",
+      "name": "NC",
+      "type": "no_connect"
+    }
+  }
+}

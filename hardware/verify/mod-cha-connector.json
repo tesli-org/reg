@@ -1,0 +1,58 @@
+{
+  "project": "mod-cha",
+  "revision": "r2",
+  "connector": "J1",
+  "mpn": "BHR-12-VUA",
+  "footprint": "Connector_IDC:IDC-Header_2x06_P2.54mm_Vertical",
+  "pins": {
+    "1": {
+      "signal": "VPACK",
+      "net": "/VPACK"
+    },
+    "2": {
+      "signal": "GND",
+      "net": "GND"
+    },
+    "3": {
+      "signal": "+5V",
+      "net": "+5V"
+    },
+    "4": {
+      "signal": "GND",
+      "net": "GND"
+    },
+    "5": {
+      "signal": "+3V3",
+      "net": "+3V3"
+    },
+    "6": {
+      "signal": "GND",
+      "net": "GND"
+    },
+    "7": {
+      "signal": "RNG_OUT",
+      "net": "/RNG_OUT"
+    },
+    "8": {
+      "signal": "GND",
+      "net": "GND"
+    },
+    "9": {
+      "signal": "CH_EN",
+      "net": "/CH_EN"
+    },
+    "10": {
+      "signal": "SDA",
+      "net": "/SDA"
+    },
+    "11": {
+      "signal": "SCL",
+      "net": "/SCL"
+    },
+    "12": {
+      "signal": "GND",
+      "net": "GND"
+    }
+  },
+  "matches_spec": true
+}

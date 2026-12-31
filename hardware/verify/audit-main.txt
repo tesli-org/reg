@@ -1,0 +1,11 @@
+=== /workspace/bohm/kicad/reg-v2/main/main.kicad_sch
+Sheets: main.kicad_sch, power_in.kicad_sch, power_rails.kicad_sch, usb_iso.kicad_sch, mcu.kicad_sch, modules.kicad_sch, sensors.kicad_sch
+Wire interiors through pins: 1
+  mcu.kicad_sch: [[74.93, 130.81], [74.93, 144.78]] -> R19.2 (~) [10k] at [74.93, 135.89], net /RP2040 MCU, Flash & Debug/QSPI_SS [contiguous collinear segments]
+Shorted two-terminal parts: 0
+IC pins on power that are not obviously supply/ground pins: 5
+  /Galvanic USB Isolation (ADuM3160)/ U3.12 (PIN, input) [ADuM3160] -> +3V3: ['IC signal pin on positive rail']
+  /Galvanic USB Isolation (ADuM3160)/ U3.13 (SPD, input) [ADuM3160] -> +3V3: ['IC signal pin on positive rail']
+  /Main Switch, 5V Buck, 3V3, Chassis/ U23.5 (FB/VO, input) [MAX17501F 5V PWM] -> +5V: ['IC signal pin on positive rail']
+  /Main Switch, 5V Buck, 3V3, Chassis/ U24.3 (EN, input) [LP5907MFX-3.3] -> +5V: ['IC signal pin on positive rail']
+  /RP2040 MCU, Flash & Debug/ U4.19 (TESTEN, input) [RP2040] -> GND: ['IC non-ground pin on ground']

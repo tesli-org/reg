@@ -1,0 +1,12 @@
+=== /workspace/bohm/kicad/reg-v2/mod-cha/mod-cha.kicad_sch
+Sheets: mod-cha.kicad_sch
+Wire interiors through pins: 0
+Shorted two-terminal parts: 0
+IC pins on power that are not obviously supply/ground pins: 7
+  / U7.5 (EN, input) [TPS7A4101DGN] -> +5V: ['IC signal pin on positive rail']
+  / U20.6 (AIN2, input) [ADS1115IDGSR] -> /+2V8_CHA: ['IC signal pin on positive rail']
+  / U8.3 (EN/UV, input) [LT3042EMSE] -> /+13V5_PRE: ['IC signal pin on positive rail']
+  / U20.1 (ADDR, input) [ADS1115IDGSR] -> GND: ['IC non-ground pin on ground']
+  / U20.7 (AIN3, input) [ADS1115IDGSR] -> GND: ['IC non-ground pin on ground']
+  / U8.5 (ILIM, passive) [LT3042EMSE] -> GND: ['IC non-ground pin on ground']
+  / U8.6 (PGFB, input) [LT3042EMSE] -> GND: ['IC non-ground pin on ground']
